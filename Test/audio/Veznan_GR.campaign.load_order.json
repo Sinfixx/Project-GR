@@ -1,0 +1,9 @@
+{
+    "load_order":
+    [
+        "secondary_banks/Cathelia_empty_sound_single_instance.bank",
+        "secondary_banks/Veznan_GR_bufffx.bank",
+        "secondary_banks/hero_grave_robber.bank",
+        "secondary_banks/Veznan_General.bank"
+    ]
+}

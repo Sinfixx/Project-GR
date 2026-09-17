@@ -1,0 +1,34 @@
+{
+    "event_guid_overrides":
+    [
+        {"event_id": "event:/general/char/summon_enemy",                                  "guid_override":"{f94c6a87-9c31-42be-a7bd-97c10b3317af}"},
+        {"event_id": "event:/general/char/death_enemy",                                   "guid_override":"{f94c6a87-9c31-42be-a7bd-97c10b3317af}"},
+        {"event_id": "event:/char/enemy/corpse_vo_death",                                 "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/corpse_large_vo_death",                           "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/collector_battle_vo_death",                       "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/collector_protect_vo_death",                      "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/collector_shaman_vo_death",                       "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+
+        {"event_id": "event:/char/ally/grave_robber_pick_Veznan_GR",                      "guid_override":"{5e6192df-9e62-44a0-8e08-1494bbebfb16}"},
+        {"event_id": "event:/char/ally/grave_robber_pick_miss_Veznan_GR",                 "guid_override":"{68fa967d-cfd3-4996-a726-4a8d13861de1}"},
+        {"event_id": "event:/char/ally/grave_robber_lunge_Veznan_GR",                     "guid_override":"{323b22a5-c228-4728-a041-86d136da3c1c}"},
+        {"event_id": "event:/char/ally/grave_robber_lunge_miss_Veznan_GR",                "guid_override":"{bafc7150-2e9b-450c-bc2b-a6b02998bf7a}"},
+        {"event_id": "event:/char/ally/grave_robber_pirouette_Veznan_GR",                 "guid_override":"{71e9d39c-3222-442b-ac32-4a354a02d354}"},
+        {"event_id": "event:/char/ally/grave_robber_pirouette_miss_Veznan_GR",            "guid_override":"{bd5a6abb-6f12-40d9-a78f-9a7ad7b35d6e}"},
+        {"event_id": "event:/char/ally/grave_robber_shadow_fade_Veznan_GR",               "guid_override":"{336422b0-dd96-4077-8b95-e1edabdb7c35}"},
+        {"event_id": "event:/char/ally/grave_robber_shadow_fade_miss_Veznan_GR",          "guid_override":"{6e2a234b-913d-427f-b7d8-c8a7a1963c47}"},
+        {"event_id": "event:/char/ally/grave_robber_thrown_dagger_Veznan_GR",             "guid_override":"{0ec07f3b-1d46-4075-8453-dd317668b25c}"},
+        {"event_id": "event:/char/ally/grave_robber_thrown_dagger_miss_Veznan_GR",        "guid_override":"{84544d80-da50-49cd-99f9-7832706a4414}"},
+        {"event_id": "event:/char/ally/grave_robber_poison_dart_Veznan_GR",               "guid_override":"{84b71ce5-a6e4-4ba0-a87c-3f3958f51914}"},
+        {"event_id": "event:/char/ally/grave_robber_poison_dart_miss_Veznan_GR",          "guid_override":"{43402ea4-f175-42d7-89e8-55aa93d58eae}"},
+        {"event_id": "event:/char/ally/grave_robber_toxin_trickery_Veznan_GR",            "guid_override":"{702b5c39-d391-4835-9e5a-fdbec356aec9}"},
+        {"event_id": "event:/char/ally/grave_robber_toxin_trickery_miss_Veznan_GR",       "guid_override":"{c2bb13e4-87ba-4637-b93b-5c2b15ec98b9}"},
+        {"event_id": "event:/char/ally/grave_robber_GR_riposte_Veznan_GR",                "guid_override":"{0ec07f3b-1d46-4075-8453-dd317668b25c}"},
+        {"event_id": "event:/char/ally/grave_robber_GR_riposte_miss_Veznan_GR",           "guid_override":"{84544d80-da50-49cd-99f9-7832706a4414}"},
+
+        {"event_id": "event:/general/status/buff_fx_daze_bufffx_onset",                   "guid_override":"{42914340-13f2-45af-858b-4edfbaa0f33c}"},
+        {"event_id": "event:/general/status/buff_fx_AD_bufffx_onset",                     "guid_override":"{a7a206a8-fe49-4b82-b3e7-aabaf096c432}"},
+        {"event_id": "event:/general/items/poison_dart_2",                                "guid_override":"{20fb5804-c263-41d9-989f-5c136c13b9bc}"},
+        {"event_id": "event:/props/curios/Veznan_GR_cask",                                "guid_override":"{492d6a15-73f9-4538-8389-dc67850b8ae5}"}
+    ]
+}

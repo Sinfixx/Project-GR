@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root>
+  <language id="english">
+	<entry id="combat_skill_name_grave_robber_toxin_trickery"><![CDATA[Glint In The Dark]]></entry>
+	<entry id="upgrade_tree_name_grave_robber.toxin_trickery"><![CDATA[Glint In The Dark]]></entry>
+	<entry id="buff_stat_tooltip_upgrade_discount_GRmarkedBlightammountTT"><![CDATA[+100%% {colour_start|blight}Blight{colour_end} Amount vs {colour_start|mark}Marked{colour_end}]]></entry>
+ </language>
+</root>
+

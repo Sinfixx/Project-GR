@@ -1,0 +1,20 @@
+{
+    "goals": [
+        {
+            "id": "Veznan_GR_gather",
+            "type": "gather",
+            "starting_items": [],
+            "ignore_fog_of_war": false,
+            "show_as_quest": false,
+            "data": {
+                "curio_name": "Veznan_GR_cask",
+                "item": {
+                    "type": "quest_item",
+                    "id": "Veznan_GR_spirit",
+                    "amount": 3
+                }
+            }
+        }
+    ],
+    "town_progression_goal_ids": []
+}

@@ -1,0 +1,20 @@
+
+grave_robber.sprite.daze_bufffx.png
+size: 192,120
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+daze_halo
+  rotate: false
+  xy: 1, 2
+  size: 131, 114
+  orig: 131, 114
+  offset: 0, 0
+  index: -1
+daze_swirl
+  rotate: false
+  xy: 134, 2
+  size: 56, 54
+  orig: 56, 54
+  offset: 0, 0
+  index: -1

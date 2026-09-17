@@ -1,0 +1,13 @@
+
+grave_robber.sprite.mist_bufffx.png
+size: 1242,946
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+glow
+  rotate: false
+  xy: 2, 2
+  size: 1235, 940
+  orig: 1235, 940
+  offset: 0, 0
+  index: -1

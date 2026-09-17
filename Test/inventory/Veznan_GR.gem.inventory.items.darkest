@@ -1,0 +1,6 @@
+inventory_item: .type "gem" .id "pick_1" .base_stack_limit 5 .can_modify_stack_limit false .purchase_gold_value 0 .sell_gold_value 1750
+inventory_item: .type "gem" .id "pick_2" .base_stack_limit 5 .can_modify_stack_limit false .purchase_gold_value 0 .sell_gold_value 1750
+inventory_item: .type "gem" .id "pick_3" .base_stack_limit 5 .can_modify_stack_limit false .purchase_gold_value 0 .sell_gold_value 1750
+inventory_item: .type "gem" .id "pick_4" .base_stack_limit 5 .can_modify_stack_limit false .purchase_gold_value 0 .sell_gold_value 750
+inventory_item: .type "gem" .id "pick_5" .base_stack_limit 5 .can_modify_stack_limit false .purchase_gold_value 0 .sell_gold_value 1250
+inventory_item: .type "gem" .id "pick_6" .base_stack_limit 1 .can_modify_stack_limit false .purchase_gold_value 0 .sell_gold_value 4750

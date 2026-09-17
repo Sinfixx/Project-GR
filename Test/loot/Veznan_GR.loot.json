@@ -1,0 +1,134 @@
+{
+   "loot_tables" :
+   [
+      {
+         "id" : "GR_Pick_Loot1",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 300, "data" : { }},
+            { "type" : "item", "chances" : 330, "data" : { "type" : "gem", "id" : "pick_4", "amount" : 1 }},
+            { "type" : "item", "chances" : 170, "data" : { "type" : "gem", "id" : "pick_5", "amount" : 1 }},
+            { "type" : "item", "chances" : 40,  "data" : { "type" : "gem", "id" : "pick_6", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_1", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_2", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_3", "amount" : 1 }},
+            { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "Veznan_GR_rarity_1" }}
+         ]
+      },
+      {
+         "id" : "GR_Pick_Loot2",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 250, "data" : { }},
+            { "type" : "item", "chances" : 360, "data" : { "type" : "gem", "id" : "pick_4", "amount" : 1 }},
+            { "type" : "item", "chances" : 185, "data" : { "type" : "gem", "id" : "pick_5", "amount" : 1 }},
+            { "type" : "item", "chances" : 45,  "data" : { "type" : "gem", "id" : "pick_6", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_1", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_2", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_3", "amount" : 1 }},
+            { "type" : "trinket", "chances" : 10, "data" : { "rarity" : "Veznan_GR_rarity_1" }}
+         ]
+      },
+      {
+         "id" : "GR_Pick_Loot3",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 200, "data" : { }},
+            { "type" : "item", "chances" : 360, "data" : { "type" : "gem", "id" : "pick_4", "amount" : 1 }},
+            { "type" : "item", "chances" : 185, "data" : { "type" : "gem", "id" : "pick_5", "amount" : 1 }},
+            { "type" : "item", "chances" : 45,  "data" : { "type" : "gem", "id" : "pick_6", "amount" : 1 }},
+            { "type" : "item", "chances" : 65,  "data" : { "type" : "gem", "id" : "pick_1", "amount" : 1 }},
+            { "type" : "item", "chances" : 65,  "data" : { "type" : "gem", "id" : "pick_2", "amount" : 1 }},
+            { "type" : "item", "chances" : 65,  "data" : { "type" : "gem", "id" : "pick_3", "amount" : 1 }},
+            { "type" : "trinket", "chances" : 15, "data" : { "rarity" : "Veznan_GR_rarity_1" }}
+         ]
+      },
+      {
+         "id" : "GR_Pick_Loot4",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 150, "data" : { }},
+            { "type" : "item", "chances" : 390, "data" : { "type" : "gem", "id" : "pick_4", "amount" : 1 }},
+            { "type" : "item", "chances" : 200, "data" : { "type" : "gem", "id" : "pick_5", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_6", "amount" : 1 }},
+            { "type" : "item", "chances" : 65,  "data" : { "type" : "gem", "id" : "pick_1", "amount" : 1 }},
+            { "type" : "item", "chances" : 65,  "data" : { "type" : "gem", "id" : "pick_2", "amount" : 1 }},
+            { "type" : "item", "chances" : 65,  "data" : { "type" : "gem", "id" : "pick_3", "amount" : 1 }},
+            { "type" : "trinket", "chances" : 15, "data" : { "rarity" : "Veznan_GR_rarity_1" }}
+         ]
+      },
+      {
+         "id" : "GR_Pick_Loot5",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 100, "data" : { }},
+            { "type" : "item", "chances" : 390, "data" : { "type" : "gem", "id" : "pick_4", "amount" : 1 }},
+            { "type" : "item", "chances" : 200, "data" : { "type" : "gem", "id" : "pick_5", "amount" : 1 }},
+            { "type" : "item", "chances" : 50,  "data" : { "type" : "gem", "id" : "pick_6", "amount" : 1 }},
+            { "type" : "item", "chances" : 80,  "data" : { "type" : "gem", "id" : "pick_1", "amount" : 1 }},
+            { "type" : "item", "chances" : 80,  "data" : { "type" : "gem", "id" : "pick_2", "amount" : 1 }},
+            { "type" : "item", "chances" : 80,  "data" : { "type" : "gem", "id" : "pick_3", "amount" : 1 }},
+            { "type" : "trinket", "chances" : 20, "data" : { "rarity" : "Veznan_GR_rarity_1" }}
+         ]
+      },
+      {
+         "id" : "Veznan_GR_Loot",
+         "difficulty" : 0,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "Veznan_GR_rarity_3" }}
+         ]
+      },
+      {
+         "id" : "Poison_dart_Loot",
+         "difficulty" : 1,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 80, "data" : { }},
+            { "type" : "item", "chances" : 20, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Poison_dart_Loot",
+         "difficulty" : 3,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 75, "data" : { }},
+            { "type" : "item", "chances" : 25, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Poison_dart_Loot",
+         "difficulty" : 5,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 70, "data" : { }},
+            { "type" : "item", "chances" : 30, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
+         ]
+      },
+      {
+         "id" : "Poison_dart_Loot",
+         "difficulty" : 6,
+         "dungeon" : "",
+         "entries" :
+         [
+            { "type" : "nothing", "chances" : 65, "data" : { }},
+            { "type" : "item", "chances" : 35, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
+         ]
+      }
+   ]
+}

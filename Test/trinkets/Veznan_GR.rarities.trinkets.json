@@ -1,0 +1,20 @@
+{
+   "rarities":
+   [
+      {
+         "id": "Veznan_GR_rarity_1",
+         "award_category": "universal",
+         "insert_before": "very_rare"
+      },
+      {
+         "id": "Veznan_GR_rarity_2",
+         "award_category": "universal",
+         "insert_before": "very_rare"
+      },
+      {
+         "id": "Veznan_GR_rarity_3",
+         "award_category": "universal",
+         "insert_before": "very_rare"
+      }
+   ]
+}

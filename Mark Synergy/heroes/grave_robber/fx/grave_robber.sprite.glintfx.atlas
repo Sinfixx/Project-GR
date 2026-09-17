@@ -1,0 +1,13 @@
+
+grave_robber.sprite.glintfx.png
+size: 361,573
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+sword_trail
+  rotate: false
+  xy: 1, 1
+  size: 358, 570
+  orig: 358, 570
+  offset: 0, 0
+  index: -1

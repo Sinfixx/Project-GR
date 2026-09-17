@@ -1,0 +1,13 @@
+{
+   "sets":
+   [
+      {
+         "id" : "Veznan_GR_set_1",
+         "buffs" :
+         [
+            "Veznan_GR_trinket_Tooltip_3",
+            "Veznan_GR_trinket_Tooltip_4"
+         ]
+      }
+   ]
+}

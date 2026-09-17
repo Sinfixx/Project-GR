@@ -1,0 +1,27 @@
+
+Veznan_GR_cask.png
+size: 1050,384
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+active
+  rotate: true
+  xy: 2, 2
+  size: 380, 361
+  orig: 380, 361
+  offset: 0, 0
+  index: -1
+closed
+  rotate: true
+  xy: 719, 7
+  size: 375, 329
+  orig: 375, 329
+  offset: 0, 0
+  index: -1
+open
+  rotate: true
+  xy: 365, 2
+  size: 380, 352
+  orig: 380, 352
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,60 @@
+{
+    "events": [
+        {
+            "id": "Veznan_GR_bonus_trinket",
+            "base_chance": 5.0,
+            "per_not_rolled_additional_chance": 5.0,
+            "cooldown": 0,
+            "is_unique" : true,
+            "priority":"highest",
+            "requirements": {
+                "minimum_week": 25,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "neutral",
+            "sprite": "town_event_empty_kegs",
+            "sprite_attachment": "tavern",
+            "data": [
+                {
+                    "type": "plot_quest",
+                    "string_data": "Veznan_GR_trinket_quest",
+                    "number_data": 1.0
+                }
+            ]
+        },
+        {
+            "id": "Veznan_GR_reward",
+            "base_chance": 0.0,
+            "per_not_rolled_additional_chance": 0.0,
+            "cooldown": 0,
+            "is_unique": true,
+            "requirements": {
+                "minimum_week": 0,
+                "dead_heroes": 0,
+                "hero_level_counts": [],
+                "upgrades_purchased": [],
+                "trinket_storage_count": 0
+            },
+            "town_ambience_paramater_ids": [],
+            "tone": "good",
+            "sprite": "town_event_mardi_gras",
+            "sprite_attachment": "tavern",
+            "data": [
+                {
+                    "type": "free_activity",
+                    "string_data": "bar",
+                    "number_data": 0.0
+                },
+                {
+                    "type": "bonus_currency",
+                    "string_data": "gold",
+                    "number_data": 30000.0
+                }
+            ]
+        }
+    ]
+}

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<project>
+	<PreviewIconFile>preview_icon.png</PreviewIconFile>
+	<ItemDescriptionShort/>
+	<ModDataPath>C:/Users/davij/OneDrive/Desktop/ddmods/grrework/</ModDataPath>
+	<Title>Mark Synergy Grave Robber</Title>
+	<Language>english</Language>
+	<UpdateDetails/>
+	<Visibility>public</Visibility>
+	<UploadMode>direct_upload</UploadMode>
+	<VersionMajor>0</VersionMajor>
+	<VersionMinor>0</VersionMinor>
+	<TargetBuild>0</TargetBuild>
+	<Tags>
+		<Tags>Class Tweaks</Tags>
+		<Tags>Grave Robber</Tags>
+	</Tags>
+	<ItemDescription>Glint in the dark has a custom sprite, visual effect and sound effect. </ItemDescription>
+	<PublishedFileId>3680804369</PublishedFileId>
+</project>
+

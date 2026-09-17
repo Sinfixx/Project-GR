@@ -1,0 +1,5042 @@
+{
+    "entries":
+    [
+        {
+            "id": "Veznan_GR_actordot",
+            "update_duration_type": "after_turn_attack_kill",
+            "duration_elements":
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "Veznan_GR_AD_bufffx",
+                        "Veznan_GR_completion"
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Veznan_GR_trinket_AD1",
+            "update_duration_type": "after_turn_attack",
+            "duration_elements":
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Veznan_GR_trinket_AD2",
+            "update_duration_type": "after_turn_friendly",
+            "duration_elements":
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF1"
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Veznan_GR_trinket_AD3",
+            "update_duration_type": "after_turn_friendly",
+            "duration_elements":
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_ACTION",
+                        "Veznan_GR_trinket_DEBUFF"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "Veznan_GR_trinket_AD4",
+            "update_duration_type": "after_turn_attack_kill",
+            "duration_elements":
+            [
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 0.00,
+                    "completion_effects":
+                    [
+                    ],
+                    "increment_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ]
+                },
+                {
+                    "completion_chance": 1.00,
+                    "completion_effects":
+                    [
+                        "Veznan_GR_trinket_BUFF2"
+                    ],
+                    "increment_effects":
+                    [
+                    ]
+                }
+            ]
+        }
+    ]
+}

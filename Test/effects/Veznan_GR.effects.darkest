@@ -1,0 +1,217 @@
+//Grave_robber
+//-------------------------
+//pick
+effect: .name "Veznan_GR_Quirk" .target "performer" .chance 150% .disease Veznan_GR_quirk_0 .on_hit true .on_miss false .queue false .apply_once true .skill_instant true .has_description false
+
+effect: .name "Veznan_GR_Actordot"     .target "performer" .chance 100%  .actor_dot "Veznan_GR_actordot" .on_hit true .on_miss true .queue false .apply_once true .has_description false .can_apply_on_death true
+effect: .name "GR_Pick_Debuff_instant" .target "performer" .chance 100%  .buff_ids "GR_Pick_DMGL_Debuff" "GR_Pick_DMGH_Debuff" .on_hit true .on_miss false .queue false .skill_instant true .has_description false
+effect: .name "GR_Pick_Debuff"         .target "performer" .chance 100%  .buff_source_type bsrc_notspecified .buff_ids "GR_Pick_Corpse_Debuff" .duration 1 .buff_duration_type before_turn .on_hit true .on_miss false .queue false .has_description false .can_apply_on_death false
+effect: .name "GR_Pick_Target_Debuff"  .target "target"    .chance 5000% .buff_source_type bsrc_notspecified .buff_ids "GR_Pick_Target_Debuff" .duration 1 .on_hit true .on_miss false .queue false .has_description false .can_apply_on_death false
+effect: .name "GR_Pick_Buff_ON"        .target "target"    .chance 5000% .swap_source_and_target true .buff_source_type bsrc_notspecified .buff_ids "GR_Pick_Debuff_Chance_ON" .duration 1 .buff_duration_type before_turn .on_hit true .on_miss false .queue false .has_description false .can_apply_on_death false
+effect: .name "GR_Pick_Target_Buff"    .target "target"    .chance 5000% .buff_source_type bsrc_notspecified .buff_ids "GR_Pick_Target_Buff" .duration 1 .on_hit true .on_miss false .queue false .has_description false .can_apply_on_death false
+effect: .name "GR_Pick_Buff"           .target "performer" .chance 100%  .buff_source_type bsrc_notspecified .buff_ids "GR_Pick_Corpse_Buff" .duration 1 .buff_duration_type before_turn .on_hit true .on_miss false .queue false .has_description false .can_apply_on_death false
+effect: .name "GR_Pick_loot_get_A1"    .target "performer" .chance 100%  .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Pick1_A .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false .has_description false
+effect: .name "GR_Pick_loot_get_B1"    .target "performer" .chance 100%  .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Pick1_B .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false .has_description false
+effect: .name "GR_Pick_loot_get_C1"    .target "performer" .chance 100%  .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Pick1_C .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false .has_description false
+effect: .name "GR_Pick_loot_get_D1"    .target "performer" .chance 100%  .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Pick1_D .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false .has_description false
+effect: .name "GR_Pick_loot_get_E1"    .target "performer" .chance 100%  .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Pick1_E .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false .has_description false
+effect: .name "GR_Pick_TT1"            .target "performer" .chance 100%  .buff_ids "GR_Pick_TT_0" "GR_Pick_TT_6" "GR_Pick_TT_1" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Pick_TT2"            .target "performer" .chance 100%  .buff_ids "GR_Pick_TT_0" "GR_Pick_TT_6" "GR_Pick_TT_2" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Pick_TT3"            .target "performer" .chance 100%  .buff_ids "GR_Pick_TT_0" "GR_Pick_TT_6" "GR_Pick_TT_3" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Pick_TT4"            .target "performer" .chance 100%  .buff_ids "GR_Pick_TT_0" "GR_Pick_TT_6" "GR_Pick_TT_4" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Pick_TT5"            .target "performer" .chance 100%  .buff_ids "GR_Pick_TT_0" "GR_Pick_TT_6" "GR_Pick_TT_5" .on_hit true .on_miss false .skill_instant true .has_description true
+
+effect: .name "GR_Pick_loot_Buff"   .target "performer" .chance 100% .buff_ids "GR_Pick_loot_Buff" .duration 1 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_Debuff" .spawn_target_actor_base_class_id grave_robber .target "target" .chance -5000% .swap_source_and_target true .buff_ids "GR_Pick_loot_Debuff" .duration 1 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_Dmg"    .target "performer" .chance 100% .health_damage 5 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_get_A2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters GR_Pick2_A .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_get_B2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters GR_Pick2_B .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_get_C2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters GR_Pick2_C .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_get_D2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters GR_Pick2_D .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_get_E2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters GR_Pick2_E .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_StressHeal1" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .healstress 4 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_StressHeal2" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .healstress 5 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_StressHeal3" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .healstress 6 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_StressHeal4" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .healstress 7 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_StressHeal5" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .healstress 8 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_Stealth"     .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .stealth 1 .duration 2 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_Buff_OFF"    .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_notspecified .buff_ids "GR_Pick_Debuff_Chance_OFF" .duration 1 .buff_duration_type before_turn .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_kill1"  .target "performer" .chance 100% .kill_enemy_types GR_Pick2 .on_hit true .on_miss false .queue false
+effect: .name "GR_Pick_loot_kill2"  .target "performer" .chance 100% .kill_enemy_types GR_Pick1 .on_hit true .on_miss false .queue false
+
+effect: .name "GR_Steal_Buff1" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 100% .steal_buff_source_type bsrc_riposte .on_hit true .on_miss false .queue false
+effect: .name "GR_Steal_Buff2" .target "performer" .chance 100% .steal_buff_source_type bsrc_riposte .on_hit true .on_miss false .queue false
+
+effect: .name "GR_Riposte_BuffTT1" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_TT1a" "GR_Riposte_Buff_TT1b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_BuffTT2" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_TT2a" "GR_Riposte_Buff_TT2b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_BuffTT3" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_TT3a" "GR_Riposte_Buff_TT3b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_BuffTT4" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_TT4a" "GR_Riposte_Buff_TT4b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_BuffTT5" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_TT5a" "GR_Riposte_Buff_TT5b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+
+effect: .name "GR_Riposte_Buff1a" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_ACC1" "GR_Riposte_Buff_CRIT1" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff2a" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_ACC2" "GR_Riposte_Buff_CRIT2" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff3a" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_ACC3" "GR_Riposte_Buff_CRIT3" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff4a" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Riposte_Buff_ACC4" "GR_Riposte_Buff_CRIT4" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+
+effect: .name "GR_Riposte_Buff1b" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Buff_Poison_DmgH1" "GR_Buff_Poison_DmgL1" "GR_Buff_Mark_DmgH1" "GR_Buff_Mark_DmgL1" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff2b" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Buff_Poison_DmgH2" "GR_Buff_Poison_DmgL2" "GR_Buff_Mark_DmgH2" "GR_Buff_Mark_DmgL2" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff3b" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Buff_Poison_DmgH3" "GR_Buff_Poison_DmgL3" "GR_Buff_Mark_DmgH3" "GR_Buff_Mark_DmgL3" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff4b" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Buff_Poison_DmgH4" "GR_Buff_Poison_DmgL4" "GR_Buff_Mark_DmgH4" "GR_Buff_Mark_DmgL4" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+effect: .name "GR_Riposte_Buff5b" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_riposte .buff_ids "GR_Buff_Poison_DmgH5" "GR_Buff_Poison_DmgL5" "GR_Buff_Mark_DmgH5" "GR_Buff_Mark_DmgL5" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss false .queue false
+
+effect: .name "Poison_dart_Restart_ON"  .target "performer" .chance 100% .buff_source_type bsrc_notspecified .buff_ids "Poison_dart_Restart_ON" .duration 1 .buff_duration_type before_turn .on_hit true .on_miss true .queue false .has_description false .can_apply_on_death true .crit_doesnt_apply_to_roll true
+effect: .name "Poison_dart_loot_A1"     .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters Poison_dart_A .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss true .queue false .apply_once true .has_description false .can_apply_on_death true
+effect: .name "Poison_dart_loot_A2"     .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters Poison_dart_B .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss true .queue false .apply_once true .has_description false .can_apply_on_death true
+effect: .name "Poison_dart_loot_A3"     .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters Poison_dart_C .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss true .queue false .apply_once true .has_description false .can_apply_on_death true
+effect: .name "Poison_dart_loot_A4"     .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters Poison_dart_D .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss true .queue false .apply_once true .has_description false .can_apply_on_death true
+effect: .name "Poison_dart_loot_A5"     .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters Poison_dart_E .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss true .queue false .apply_once true .has_description false .can_apply_on_death true
+effect: .name "Poison_dart_loot_Buff"   .target "performer" .chance 100% .buff_ids "Poison_dart_loot_Buff" .duration 1 .on_hit true .on_miss false .queue false
+effect: .name "Poison_dart_loot_Debuff" .spawn_target_actor_base_class_id grave_robber .target "target" .chance -5000% .swap_source_and_target true .buff_ids "Poison_dart_loot_Debuff" .duration 1 .on_hit true .on_miss false .queue false
+effect: .name "Poison_dart_loot_Dmg"    .target "performer" .chance 100% .health_damage 5 .on_hit true .on_miss false .queue false
+effect: .name "Poison_dart_Restart_OFF" .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_source_type bsrc_notspecified .buff_ids "Poison_dart_Restart_OFF" .duration 1 .buff_duration_type before_turn .on_hit true .on_miss false .queue false
+effect: .name "Poison_dart_loot_B"      .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot true .summon_monsters Poison_dart_F .summon_chances 1 .summon_ranks 4 .on_hit true .on_miss false .queue false
+effect: .name "Poison_dart_loot_kill1"  .target "performer" .chance 100% .kill_enemy_types Poison_dart_F .on_hit true .on_miss false .queue false
+effect: .name "Poison_dart_loot_kill2"  .target "performer" .chance 100% .kill_enemy_types Poison_dart_A .on_hit true .on_miss false .queue false
+
+effect: .name "GR_Pick_corpse_kill" .target "target" .chance 100% .kill_enemy_types corpse .on_hit true .on_miss false .queue true .has_description false .can_apply_on_death false
+
+//lunge
+effect: .name "GR_Poison_Killer1" .target "performer" .chance 100% .keyStatus "poisoned" .combat_stat_buff 1 .damage_low_multiply 20% .damage_high_multiply 20% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Poison_Killer2" .target "performer" .chance 100% .keyStatus "poisoned" .combat_stat_buff 1 .damage_low_multiply 22% .damage_high_multiply 22% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Poison_Killer3" .target "performer" .chance 100% .keyStatus "poisoned" .combat_stat_buff 1 .damage_low_multiply 25% .damage_high_multiply 25% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Poison_Killer4" .target "performer" .chance 100% .keyStatus "poisoned" .combat_stat_buff 1 .damage_low_multiply 28% .damage_high_multiply 28% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Poison_Killer5" .target "performer" .chance 100% .keyStatus "poisoned" .combat_stat_buff 1 .damage_low_multiply 33% .damage_high_multiply 33% .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "GR_Poison_Killer_TT1" .target "performer" .chance 100% .buff_ids "GR_Poison_Killer_TT1" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Poison_Killer_TT2" .target "performer" .chance 100% .buff_ids "GR_Poison_Killer_TT2" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Poison_Killer_TT3" .target "performer" .chance 100% .buff_ids "GR_Poison_Killer_TT3" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Poison_Killer_TT4" .target "performer" .chance 100% .buff_ids "GR_Poison_Killer_TT4" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Poison_Killer_TT5" .target "performer" .chance 100% .buff_ids "GR_Poison_Killer_TT5" .on_hit true .on_miss false .skill_instant true .has_description true
+
+//pirouette
+effect: .name "Pirouette_Debuff" .target "performer" .chance 100% .buff_ids "Pirouette_Debuff" "Pirouette_Debuff_TT" "Pirouette_Bufffx_TT" .on_hit true .on_miss true .queue true .apply_once true .has_description false .can_apply_on_death true .crit_doesnt_apply_to_roll true
+effect: .name "Pirouette_Daze"   .target "performer" .chance 0% .daze 1 .duration 1 .on_hit false .on_miss false .queue true .apply_once true .has_description false
+effect: .name "GR_Daze_CD"       .target "performer" .chance 100% .buff_ids "GR_Daze_CD" "GR_Daze_CD_TT" .on_hit true .on_miss true .queue true .apply_once true .has_description false .can_apply_on_death true .crit_doesnt_apply_to_roll true
+effect: .name "Pirouette_TT"     .target "performer" .chance 100% .buff_ids "Pirouette_TT_1" "Pirouette_TT_2" .on_hit true .on_miss false .skill_instant true .has_description true
+
+//shadow_fade
+effect: .name "Shadow_fade_Stealth" .target "performer" .chance 100% .stealth 1 .duration 2 .on_hit true .on_miss false .queue true
+
+effect: .name "Shadow_fade_Attack1" .target "performer" .chance 100% .combat_stat_buff 1 .duration 2 .damage_low_multiply 80% .damage_high_multiply 80% .crit_chance_add 4% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Attack2" .target "performer" .chance 100% .combat_stat_buff 1 .duration 2 .damage_low_multiply 85% .damage_high_multiply 85% .crit_chance_add 5% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Attack3" .target "performer" .chance 100% .combat_stat_buff 1 .duration 2 .damage_low_multiply 90% .damage_high_multiply 90% .crit_chance_add 6% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Attack4" .target "performer" .chance 100% .combat_stat_buff 1 .duration 2 .damage_low_multiply 95% .damage_high_multiply 95% .crit_chance_add 7% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Attack5" .target "performer" .chance 100% .combat_stat_buff 1 .duration 2 .damage_low_multiply 100% .damage_high_multiply 100% .crit_chance_add 8% .on_hit true .on_miss false .queue true
+
+effect: .name "Shadow_fade_Dodge1" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .defense_rating_add 10% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Dodge2" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .defense_rating_add 12% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Dodge3" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .defense_rating_add 15% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Dodge4" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .defense_rating_add 18% .on_hit true .on_miss false .queue true
+effect: .name "Shadow_fade_Dodge5" .target "performer" .chance 100% .combat_stat_buff 1 .duration 4 .defense_rating_add 20% .on_hit true .on_miss false .queue true
+
+//thrown_dagger
+effect: .name "GR_Marked_Killer1" .target "performer" .chance 100% .keyStatus "tagged" .combat_stat_buff 1 .damage_low_multiply 20% .damage_high_multiply 20% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Marked_Killer2" .target "performer" .chance 100% .keyStatus "tagged" .combat_stat_buff 1 .damage_low_multiply 22% .damage_high_multiply 22% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Marked_Killer3" .target "performer" .chance 100% .keyStatus "tagged" .combat_stat_buff 1 .damage_low_multiply 25% .damage_high_multiply 25% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Marked_Killer4" .target "performer" .chance 100% .keyStatus "tagged" .combat_stat_buff 1 .damage_low_multiply 28% .damage_high_multiply 28% .on_hit true .on_miss false .queue true .has_description false
+effect: .name "GR_Marked_Killer5" .target "performer" .chance 100% .keyStatus "tagged" .combat_stat_buff 1 .damage_low_multiply 33% .damage_high_multiply 33% .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "GR_Thrown_Dagger_TTa1" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTa0" "GR_Thrown_Dagger_TTa1" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTa2" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTa0" "GR_Thrown_Dagger_TTa2" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTa3" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTa0" "GR_Thrown_Dagger_TTa3" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTa4" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTa0" "GR_Thrown_Dagger_TTa4" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTa5" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTa0" "GR_Thrown_Dagger_TTa5" .on_hit true .on_miss false .skill_instant true .has_description true
+
+effect: .name "GR_Thrown_Dagger_TTb1" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTb1" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTb2" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTb2" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTb3" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTb3" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTb4" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTb4" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "GR_Thrown_Dagger_TTb5" .target "performer" .chance 100% .buff_ids "GR_Thrown_Dagger_TTb5" .on_hit true .on_miss false .skill_instant true .has_description true
+
+//poison_dart
+effect: .name "Poison_dart_Blight1" .target "target" .chance 100% .dotPoison 2 .duration 3 .on_hit true .on_miss false .queue true .can_apply_on_death true .has_description false
+effect: .name "Poison_dart_Blight2" .target "target" .chance 110% .dotPoison 3 .duration 3 .on_hit true .on_miss false .queue true .can_apply_on_death true .has_description false
+effect: .name "Poison_dart_Blight3" .target "target" .chance 120% .dotPoison 3 .duration 3 .on_hit true .on_miss false .queue true .can_apply_on_death true .has_description false
+effect: .name "Poison_dart_Blight4" .target "target" .chance 130% .dotPoison 3 .duration 3 .on_hit true .on_miss false .queue true .can_apply_on_death true .has_description false
+effect: .name "Poison_dart_Blight5" .target "target" .chance 140% .dotPoison 4 .duration 3 .on_hit true .on_miss false .queue true .can_apply_on_death true .has_description false
+
+effect: .name "Poison_dart_Debuff1" .target "target" .chance 100% .buff_ids "Poison_dart_Debuff1" .duration 3 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "Poison_dart_Debuff2" .target "target" .chance 110% .buff_ids "Poison_dart_Debuff2" .duration 3 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "Poison_dart_Debuff3" .target "target" .chance 120% .buff_ids "Poison_dart_Debuff3" .duration 3 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "Poison_dart_Debuff4" .target "target" .chance 130% .buff_ids "Poison_dart_Debuff4" .duration 3 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "Poison_dart_Debuff5" .target "target" .chance 140% .buff_ids "Poison_dart_Debuff5" .duration 3 .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "Poison_dart_Item" .target "performer" .chance 100% .use_item_type estate .use_item_id poison_dart_1 .on_hit true .on_miss true .queue true .has_description false .can_apply_on_death true
+
+effect: .name "Poison_dart_TT1" .target "performer" .chance 100% .buff_ids "Poison_dart_TT_0" "Poison_dart_TT_1a" "Poison_dart_TT_1b" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Poison_dart_TT2" .target "performer" .chance 100% .buff_ids "Poison_dart_TT_0" "Poison_dart_TT_2a" "Poison_dart_TT_2b" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Poison_dart_TT3" .target "performer" .chance 100% .buff_ids "Poison_dart_TT_0" "Poison_dart_TT_3a" "Poison_dart_TT_3b" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Poison_dart_TT4" .target "performer" .chance 100% .buff_ids "Poison_dart_TT_0" "Poison_dart_TT_4a" "Poison_dart_TT_4b" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Poison_dart_TT5" .target "performer" .chance 100% .buff_ids "Poison_dart_TT_0" "Poison_dart_TT_5a" "Poison_dart_TT_5b" .on_hit true .on_miss false .skill_instant true .has_description true
+
+//toxin_trickery
+effect: .name "Toxin_trickery_Cure"   .target "performer" .chance 100% .cure 1 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "Toxin_trickery_Debuff" .target "performer" .chance 100% .buff_ids "Toxin_trickery_Heal_Debuff" "Toxin_trickery_Heal_Buff" .on_hit true .on_miss false .queue true .skill_instant true .has_description false
+effect: .name "Toxin_trickery_Heal"   .target "performer" .chance 100% .heal_percent 0.33 .on_hit true .on_miss false .queue true .has_description false
+effect: .name "Toxin_trickery_Clear"  .target "performer" .chance 100% .steal_buff_source_type bsrc_never_again .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "Toxin_trickery_Buff_A1" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_A1" "Toxin_trickery_DEF1" "Toxin_trickery_Buff_TT_1a" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Buff_A2" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_A2" "Toxin_trickery_DEF2" "Toxin_trickery_Buff_TT_2a" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Buff_A3" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_A3" "Toxin_trickery_DEF3" "Toxin_trickery_Buff_TT_3a" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Buff_A4" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_A4" "Toxin_trickery_DEF4" "Toxin_trickery_Buff_TT_4a" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Buff_A5" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_A5" "Toxin_trickery_DEF5" "Toxin_trickery_Buff_TT_5a" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+
+effect: .name "Toxin_trickery_Clear_A1" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_B" "Toxin_trickery_Buff_TT_1b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Clear_A2" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_B" "Toxin_trickery_Buff_TT_2b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Clear_A3" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_B" "Toxin_trickery_Buff_TT_3b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Clear_A4" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_B" "Toxin_trickery_Buff_TT_4b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Clear_A5" .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_B" "Toxin_trickery_Buff_TT_5b" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Clear_B"  .target "performer" .chance 100% .buff_source_type bsrc_never_again .buff_ids "Toxin_trickery_Riposte_C" .duration 1 .buff_duration_type combat_end .on_hit true .on_miss true .queue true .has_description false
+effect: .name "Toxin_trickery_Clear_C"  .target "performer" .chance 100% .steal_buff_source_type bsrc_never_again .on_hit true .on_miss true .queue true .has_description false
+
+effect: .name "Toxin_trickery_TT1" .target "performer" .chance 100% .buff_ids "Toxin_trickery_TT_0" "Toxin_trickery_TT_1" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Toxin_trickery_TT2" .target "performer" .chance 100% .buff_ids "Toxin_trickery_TT_0" "Toxin_trickery_TT_2" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Toxin_trickery_TT3" .target "performer" .chance 100% .buff_ids "Toxin_trickery_TT_0" "Toxin_trickery_TT_3" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Toxin_trickery_TT4" .target "performer" .chance 100% .buff_ids "Toxin_trickery_TT_0" "Toxin_trickery_TT_4" .on_hit true .on_miss false .skill_instant true .has_description true
+effect: .name "Toxin_trickery_TT5" .target "performer" .chance 100% .buff_ids "Toxin_trickery_TT_0" "Toxin_trickery_TT_5" .on_hit true .on_miss false .skill_instant true .has_description true
+
+//others
+effect: .name "Veznan_GR_Crit_DEF"    .target "performer" .chance 100% .buff_source_type bsrc_crit .buff_ids "Veznan_GR_Crit_DEF1" "Veznan_GR_Crit_DEF2" .on_hit true .on_miss false .queue true .apply_once true
+effect: .name "Veznan_GR_Death_Door1" .target "performer" .chance 100% .buff_source_type bsrc_notspecified .buff_ids "Veznan_GR_item_Buff4" "GR_Death_Door_HOT_ON" .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_Death_Door2" .target "target_enemy_group" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Death_Door_A .summon_chances 1 .summon_ranks 4 .summon_limits 1 .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_Death_Door3" .target "target_enemy_group" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Death_Door_C .summon_chances 1 .summon_ranks 4 .summon_limits 1 .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_Death_Door4" .target "performer" .chance 100% .buff_source_type bsrc_notspecified .buff_ids "GR_Death_Door_HOT_OFF" .on_hit true .on_miss false .queue true
+
+effect: .name "GR_Death_Door_Bleed"   .spawn_target_actor_base_class_id grave_robber .target "target" .chance -5000% .swap_source_and_target true .dotBleed 1 .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Blight"  .spawn_target_actor_base_class_id grave_robber .target "target" .chance -5000% .swap_source_and_target true .dotPoison 1 .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Debuff1" .target "performer" .chance 100% .buff_ids "GR_Death_Door_Debuff1" .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Debuff2" .target "performer" .chance 100% .buff_ids "GR_Death_Door_Debuff2" .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Heal"    .target "performer" .chance 100% .heal_percent 1.0 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Summon1" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Death_Door_B .summon_chances 1 .summon_ranks 4 .summon_limits 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Summon2" .target "performer" .chance 100% .summon_count 1 .summon_can_spawn_loot false .summon_monsters GR_Death_Door_D .summon_chances 1 .summon_ranks 4 .summon_limits 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Buff1"   .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_ids "Veznan_GR_trinket_DMGL1" "Veznan_GR_trinket_DMGH1" .duration 1 .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_Buff2"   .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_ids "Veznan_GR_trinket_HOT" .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_kill1"   .target "performer" .chance 100% .kill_enemy_types GR_Death_Door_B .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_kill2"   .target "performer" .chance 100% .kill_enemy_types GR_Death_Door_A .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_kill3"   .target "performer" .chance 100% .kill_enemy_types GR_Death_Door_D .on_hit true .on_miss false .queue true
+effect: .name "GR_Death_Door_kill4"   .target "performer" .chance 100% .kill_enemy_types GR_Death_Door_C .on_hit true .on_miss false .queue true
+
+effect: .name "Veznan_GR_completion" .target "performer" .chance 100% .initiative_change -9 .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_AD_bufffx"  .target "performer" .chance 100% .buff_source_type bsrc_town_event .buff_ids "Veznan_GR_AD_bufffx_TT" .on_hit true .on_miss false .queue true
+
+effect: .name "poison_dart_1" .target "performer" .item 1 .chance 0% .disease Veznan_GR_quirk_0 .on_hit false .on_miss false .queue true
+effect: .name "poison_dart_2" .target "performer" .item 1 .chance 100% .bark poison_dart_error .stress 5 .on_hit true .on_miss false .queue true
+
+//trinket
+effect: .name "Veznan_GR_trinket_AD1"   .target "performer" .chance 100% .actor_dot "Veznan_GR_trinket_AD1" .on_hit true .on_miss false .queue false .apply_once true .has_description false
+effect: .name "Veznan_GR_trinket_AD2"   .target "performer" .chance 100% .actor_dot "Veznan_GR_trinket_AD2" .on_hit true .on_miss false .queue false .apply_once true .has_description false
+effect: .name "Veznan_GR_trinket_BUFF1" .target "performer" .chance 100% .buff_ids "Veznan_GR_trinket_DMGL1" "Veznan_GR_trinket_DMGH1" .duration 2 .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_trinket_HOT1"  .spawn_target_actor_base_class_id grave_robber .target "target" .chance 5000% .buff_ids "Veznan_GR_trinket_HOT" .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_trinket_HOT2"  .target "performer" .chance 100% .buff_ids "Veznan_GR_trinket_HOT" .on_hit true .on_miss false .queue true .has_description false
+
+effect: .name "Veznan_GR_trinket_AD3"    .target "performer" .chance 100% .actor_dot "Veznan_GR_trinket_AD3" .on_hit true .on_miss false .queue false .has_description false
+effect: .name "Veznan_GR_trinket_ACTION" .target "performer" .chance 100% .initiative_change 1 .on_hit true .on_miss false .queue true
+effect: .name "Veznan_GR_trinket_DEBUFF" .target "performer" .chance 100% .buff_ids "Veznan_GR_trinket_Debuff_2" .on_hit true .on_miss false .queue true
+
+effect: .name "Veznan_GR_trinket_AD4"   .target "performer" .chance 100% .actor_dot "Veznan_GR_trinket_AD4" .on_hit true .on_miss false .queue false .apply_once true .has_description false
+effect: .name "Veznan_GR_trinket_BUFF2" .target "performer" .chance 100% .buff_ids "Veznan_GR_trinket_DMGL2" "Veznan_GR_trinket_DMGH2" .on_hit true .on_miss false .queue true

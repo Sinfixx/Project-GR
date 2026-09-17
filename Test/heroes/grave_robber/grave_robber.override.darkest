@@ -1,0 +1,1 @@
+riposte_skill: .id "GR_riposte" .anim "attack_dagger" .targchestfx "thrown_dagger_target"

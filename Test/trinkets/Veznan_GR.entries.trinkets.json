@@ -1,0 +1,74 @@
+{
+   "entries":
+   [
+      {
+         "id" : "Veznan_GR_trinket_1",
+         "buffs" :
+         [
+            "GR_Death_Door_DMG_ON",
+            "Veznan_GR_trinket_Tooltip_1",
+            "Veznan_GR_trinket_Buff_1",
+            "Veznan_GR_trinket_Debuff_1",
+            "Veznan_GR_trinket_Tooltip_2"
+         ],
+         "hero_class_requirements":
+         [
+            "grave_robber"
+         ],
+         "set_id" : "Veznan_GR_set_1",
+         "rarity" : "Veznan_GR_rarity_1",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+            "Veznan_GR_trinket_AD1"
+         ],
+         "friendly_skill_additional_effects":
+         [
+            "Veznan_GR_trinket_AD2"
+         ]
+      },
+      {
+         "id" : "Veznan_GR_trinket_2",
+         "buffs" :
+         [
+            "Veznan_GR_trinket_Tooltip_5",
+            "Veznan_GR_trinket_Tooltip_6",
+            "Veznan_GR_trinket_Tooltip_7"
+         ],
+         "hero_class_requirements":
+         [
+            "grave_robber"
+         ],
+         "rarity" : "Veznan_GR_rarity_2",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "friendly_skill_additional_effects":
+         [
+            "Veznan_GR_trinket_AD3"
+         ]
+      },
+      {
+         "id" : "Veznan_GR_trinket_3",
+         "buffs" :
+         [
+            "Veznan_GR_trinket_Buff_4",
+            "Veznan_GR_trinket_Tooltip_8"
+         ],
+         "hero_class_requirements":
+         [
+            "grave_robber"
+         ],
+         "rarity" : "Veznan_GR_rarity_3",
+         "price" : 0,
+         "limit" : 1,
+         "origin_dungeon" : "",
+         "attack_skill_additional_effects":
+         [
+            "Veznan_GR_trinket_AD4"
+         ]
+      }
+   ]
+}

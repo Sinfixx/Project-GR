@@ -1,0 +1,12 @@
+{
+    "event_guid_overrides":
+    [
+        {"event_id": "event:/general/char/summon_enemy",                                  "guid_override":"{f94c6a87-9c31-42be-a7bd-97c10b3317af}"},
+        {"event_id": "event:/general/char/death_enemy",                                   "guid_override":"{f94c6a87-9c31-42be-a7bd-97c10b3317af}"},
+        {"event_id": "event:/char/enemy/corpse_vo_death",                                 "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/corpse_large_vo_death",                           "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/collector_battle_vo_death",                       "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/collector_protect_vo_death",                      "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"},
+        {"event_id": "event:/char/enemy/collector_shaman_vo_death",                       "guid_override":"{c686ddfb-cc27-482e-9c99-418fb4a1875f}"}
+    ]
+}

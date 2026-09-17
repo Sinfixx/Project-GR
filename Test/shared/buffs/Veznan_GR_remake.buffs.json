@@ -1,0 +1,2358 @@
+{
+	"buffs":
+	[
+        {
+            "id" : "GR_Pick_DMGL_Debuff",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : -5000,
+            "remove_if_not_active" : false,
+            "rule_type" : "monsterType",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "corpse"
+               }
+        },
+        {
+            "id" : "GR_Pick_DMGH_Debuff",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : -5000,
+            "remove_if_not_active" : false,
+            "rule_type" : "monsterType",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "corpse"
+               }
+        },
+        {
+            "id" : "GR_Pick_Corpse_Debuff",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "monsterType",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "corpse"
+               }
+        },
+        {
+            "id" : "GR_Pick_Corpse_Buff",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "monsterType",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "corpse"
+               }
+        },
+        {
+            "id" : "GR_Pick_Target_Debuff",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_Target_Buff",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_Debuff_Chance_ON",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actor_base_class",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "GR_Pick1"
+               }
+        },
+        {
+            "id" : "GR_Pick_Debuff_Chance_OFF",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actor_base_class",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "GR_Pick1"
+               }
+        },
+        {
+            "id" : "GR_Pick_loot_Buff",
+            "stat_type" : "damage_received_percent",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_loot_Debuff",
+            "stat_type" : "damage_received_percent",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_0",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_0",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_3",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_4",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_5",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Pick_TT_6",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Pick_TT_6",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT1a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT1a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT1b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT1b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT2a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT2a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT2b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT2b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT3a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT3a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT3b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT3b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT4a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT4a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT4b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT4b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT5a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT5a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_TT5b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Riposte_Buff_TT5b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_ACC1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.05,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_CRIT1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "crit_chance",
+            "amount" : 0.01,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_ACC2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_CRIT2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "crit_chance",
+            "amount" : 0.02,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_ACC3",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.15,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_CRIT3",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "crit_chance",
+            "amount" : 0.03,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_ACC4",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.2,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Riposte_Buff_CRIT4",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "crit_chance",
+            "amount" : 0.04,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "riposte",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgH1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.2,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgL1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.2,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgH1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.2,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgL1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.2,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgH2",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.22,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgL2",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.22,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgH2",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.22,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgL2",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.22,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgH3",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.25,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgL3",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.25,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgH3",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.25,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgL3",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.25,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgH4",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.28,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgL4",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.28,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgH4",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.28,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgL4",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.28,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgH5",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.33,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Poison_DmgL5",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.33,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgH5",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.33,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "GR_Buff_Mark_DmgL5",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.33,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actorStatus",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "tagged"
+               }
+        },
+        {
+            "id" : "Poison_dart_Restart_ON",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actor_base_class",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Poison_dart"
+               }
+        },
+        {
+            "id" : "Poison_dart_Restart_OFF",
+            "stat_type" : "debuff_chance",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "actor_base_class",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Poison_dart"
+               }
+        },
+        {
+            "id" : "Poison_dart_loot_Buff",
+            "stat_type" : "damage_received_percent",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_loot_Debuff",
+            "stat_type" : "damage_received_percent",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Poison_Killer_TT1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Poison_Killer_TT1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Poison_Killer_TT2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Poison_Killer_TT2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Poison_Killer_TT3",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Poison_Killer_TT3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Poison_Killer_TT4",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Poison_Killer_TT4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Poison_Killer_TT5",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Poison_Killer_TT5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Pirouette_Debuff",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "speed_rating",
+            "amount" : -5000,
+            "duration": 1,
+            "duration_type": "before_turn",
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "monster_type_count_min",
+            "is_false_rule" : true,
+            "rule_data" : {
+               "float" : 1,
+               "string" : "Error_Monster"
+               }
+        },
+        {
+            "id" : "Pirouette_Debuff_TT",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Pirouette_Debuff_TT",
+            "amount" : -1,
+            "duration": 1,
+            "duration_type": "before_turn",
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Pirouette_Bufffx_TT",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Pirouette_Bufffx_TT",
+            "amount" : -1,
+            "duration": 1,
+            "duration_type": "before_turn",
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : true,
+            "remove_on_battle_complete": true,
+            "rule_type" : "is_actor_status",
+            "is_false_rule" : true,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "stunned"
+               },
+               "fx": "daze_bufffx"
+        },
+        {
+            "id" : "GR_Daze_CD",
+            "stat_type" : "disable_combat_skill_attribute",
+            "stat_sub_type" : "daze",
+            "amount" : 100,
+            "duration": 3,
+            "duration_type": "after_round",
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Daze_CD_TT",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Daze_CD_TT",
+            "amount" : -1,
+            "duration": 3,
+            "duration_type": "after_round",
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Pirouette_TT_1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Pirouette_TT_1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Pirouette_TT_2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Pirouette_TT_2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTa0",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTa0",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTa1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTa1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTa2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTa2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTa3",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTa3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTa4",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTa4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTa5",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTa5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTb1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTb1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTb2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTb2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTb3",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTb3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTb4",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTb4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "GR_Thrown_Dagger_TTb5",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "GR_Thrown_Dagger_TTb5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_Debuff1",
+            "stat_type" : "resistance",
+            "stat_sub_type" : "poison",
+            "amount" : -0.2,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_Debuff2",
+            "stat_type" : "resistance",
+            "stat_sub_type" : "poison",
+            "amount" : -0.22,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_Debuff3",
+            "stat_type" : "resistance",
+            "stat_sub_type" : "poison",
+            "amount" : -0.25,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_Debuff4",
+            "stat_type" : "resistance",
+            "stat_sub_type" : "poison",
+            "amount" : -0.28,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_Debuff5",
+            "stat_type" : "resistance",
+            "stat_sub_type" : "poison",
+            "amount" : -0.33,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_0",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_0",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_1a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_1a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_2a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_2a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_3a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_3a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_4a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_4a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_5a",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_5a",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_1b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_1b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_2b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_2b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_3b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_3b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_4b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_4b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Poison_dart_TT_5b",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Poison_dart_TT_5b",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Heal_Debuff",
+            "stat_type" : "hp_heal_percent",
+            "stat_sub_type" : "",
+            "amount" : -5000,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Heal_Buff",
+            "stat_type" : "hp_heal_percent",
+            "stat_sub_type" : "",
+            "amount" : 5000,
+            "remove_if_not_active" : false,
+            "rule_type" : "hpbelow",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0.5,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_A1",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_A1",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_A2",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_A2",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_A3",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_A3",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_A4",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_A4",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_A5",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_A5",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_B",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_B",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Riposte_C",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "Toxin_trickery_Clear_C",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_DEF1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "defense_rating",
+            "amount" : 0.25,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_DEF2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "defense_rating",
+            "amount" : 0.3,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_DEF3",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "defense_rating",
+            "amount" : 0.35,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_DEF4",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "defense_rating",
+            "amount" : 0.4,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_DEF5",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "defense_rating",
+            "amount" : 0.45,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_1a",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT1",
+            "amount" : 0.00005,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               },
+               "fx": "mist_bufffx"
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_1b",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_2a",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT2",
+            "amount" : 0.00005,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               },
+               "fx": "mist_bufffx"
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_2b",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_3a",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT3",
+            "amount" : 0.00005,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               },
+               "fx": "mist_bufffx"
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_3b",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_4a",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT4",
+            "amount" : 0.00005,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               },
+               "fx": "mist_bufffx"
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_4b",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_5a",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT5",
+            "amount" : 0.00005,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               },
+               "fx": "mist_bufffx"
+        },
+        {
+            "id" : "Toxin_trickery_Buff_TT_5b",
+            "stat_type" : "quirk_tag_evolution_duration",
+            "stat_sub_type" : "Toxin_trickery_Buff_TT5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_TT_0",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Toxin_trickery_TT_0",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_TT_1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Toxin_trickery_TT_1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_TT_2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Toxin_trickery_TT_2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_TT_3",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Toxin_trickery_TT_3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_TT_4",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Toxin_trickery_TT_4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Toxin_trickery_TT_5",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Toxin_trickery_TT_5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+           "id" : "Veznan_GR_Crit_DEF1",
+           "stat_type" : "combat_stat_add",
+           "stat_sub_type" : "defense_rating",
+           "amount" : 0.1,
+           "duration" : 2,
+           "remove_if_not_active" : false,
+           "rule_type" : "always",
+           "is_false_rule" : false,
+           "rule_data" : {
+              "float" : 0,
+              "string" : ""
+           }
+        },
+        {
+           "id" : "Veznan_GR_Crit_DEF2",
+           "stat_type" : "combat_stat_add",
+           "stat_sub_type" : "defense_rating",
+           "amount" : -0.1,
+           "duration" : 2,
+           "is_clear_debuff_valid" : false,
+           "remove_if_not_active" : true,
+           "rule_type" : "has_item_id",
+           "is_false_rule" : false,
+           "rule_data" : {
+              "float" : 0,
+              "string" : "pick_1"
+          }
+        },
+        {
+            "id" : "Veznan_GR_quirk_Riposte",
+            "stat_type" : "riposte",
+            "stat_sub_type" : "",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_quirk_Riposte_Miss",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "riposte_on_miss_chance",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_Blight_Disable",
+            "stat_type" : "disable_combat_skill_attribute",
+            "stat_sub_type" : "poison",
+            "amount" : 100,
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Buff1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "damage_high",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_1"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Buff2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "damage_low",
+            "amount" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_1"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Buff3",
+            "stat_type" : "scouting_chance",
+            "stat_sub_type" : "",
+            "amount" : 0.1,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_2"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Buff4",
+            "stat_type" : "stealth",
+            "stat_sub_type" : "",
+            "amount" : 1,
+            "duration" : 1,
+            "has_description" : false,
+            "remove_if_not_active" : true,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_3"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Debuff1",
+            "stat_type" : "monsters_surprise_chance",
+            "stat_sub_type" : "",
+            "amount" : -1,
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_2"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Debuff2",
+            "stat_type" : "guard_blocked",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_3"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Debuff3",
+            "stat_type" : "stress_dmg_received_percent",
+            "stat_sub_type" : "",
+            "amount" : 0.1,
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_4"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Debuff4",
+            "stat_type" : "resolve_check_percent",
+            "stat_sub_type" : "",
+            "amount" : -0.15,
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_5"
+               }
+        },
+        {
+            "id" : "Veznan_GR_item_Debuff5",
+            "stat_type" : "party_surprise_chance",
+            "stat_sub_type" : "",
+            "amount" : 0.4,
+            "has_description" : false,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "pick_6"
+               }
+        },
+        {
+            "id" : "GR_Death_Door_DMG_ON",
+            "stat_type" : "bleed_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "monsterType",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "GR_Death_Door_A"
+               }
+        },
+        {
+            "id" : "GR_Death_Door_HOT_ON",
+            "stat_type" : "poison_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "duration" : 1,
+            "remove_if_not_active" : true,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Veznan_GR_trinket_1"
+               }
+        },
+        {
+            "id" : "GR_Death_Door_HOT_OFF",
+            "stat_type" : "poison_chance",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "duration" : 1,
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : true,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Veznan_GR_trinket_1"
+               }
+        },
+        {
+            "id" : "GR_Death_Door_Debuff1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "max_hp",
+            "amount" : 10.0,
+            "remove_if_not_active" : false,
+            "rule_type" : "is_actor_status",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "bleeding"
+               }
+        },
+        {
+            "id" : "GR_Death_Door_Debuff2",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "max_hp",
+            "amount" : 10.0,
+            "remove_if_not_active" : false,
+            "rule_type" : "is_actor_status",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "poisoned"
+               }
+        },
+        {
+            "id" : "Veznan_GR_AD_bufffx_TT",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_AD_bufffx_TT",
+            "amount" : 1,
+            "duration" : 1,
+            "duration_type": "before_turn",
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               },
+               "fx": "AD_bufffx"
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_1",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_1",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_2",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_2",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Buff_1",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.15,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Debuff_1",
+            "stat_type" : "ambush_chance",
+            "stat_sub_type" : "",
+            "amount" : 100,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_DMGL1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_low",
+            "amount" : 0.5,
+            "remove_if_not_active" : true,
+            "rule_type" : "is_stealthed",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_DMGH1",
+            "stat_type" : "combat_stat_multiply",
+            "stat_sub_type" : "damage_high",
+            "amount" : 0.5,
+            "remove_if_not_active" : true,
+            "rule_type" : "is_stealthed",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_3",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_3",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_4",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_4",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Buff_2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "defense_rating",
+            "amount" : 0.15,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Veznan_GR_trinket_1"
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Buff_3",
+            "stat_type" : "ambush_chance",
+            "stat_sub_type" : "",
+            "amount" : -100,
+            "has_description" : false,
+            "remove_if_not_active" : false,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Veznan_GR_trinket_1"
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_HOT",
+            "stat_type": "hp_dot_heal",
+            "stat_sub_type": "",
+            "amount": 5,
+            "duration" : 2,
+            "duration_type": "before_turn",
+            "remove_if_not_active" : true,
+            "rule_type" : "has_item_id",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : "Veznan_GR_trinket_1"
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_5",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_5",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_6",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_6",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_7",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_7",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Debuff_2",
+            "stat_type" : "random_target_attack_chance",
+            "stat_sub_type" : "",
+            "amount" : 0.33,
+            "duration" : 1,
+            "duration_type": "combat_end",
+            "is_clear_debuff_valid" : false,
+            "remove_if_not_active" : false,
+            "remove_on_battle_complete": true,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Tooltip_8",
+            "stat_type" : "upgrade_discount",
+            "stat_sub_type" : "Veznan_GR_trinket_TT_8",
+            "amount" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_Buff_4",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "attack_rating",
+            "amount" : 0.05,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_DMGL2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "damage_low",
+            "amount" : 1,
+            "duration" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        },
+        {
+            "id" : "Veznan_GR_trinket_DMGH2",
+            "stat_type" : "combat_stat_add",
+            "stat_sub_type" : "damage_high",
+            "amount" : 1,
+            "duration" : 1,
+            "remove_if_not_active" : false,
+            "rule_type" : "always",
+            "is_false_rule" : false,
+            "rule_data" : {
+               "float" : 0,
+               "string" : ""
+               }
+        }
+    ]
+}
