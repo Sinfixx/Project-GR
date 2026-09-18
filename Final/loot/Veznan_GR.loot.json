@@ -89,46 +89,6 @@
          [
             { "type" : "trinket", "chances" : 1, "data" : { "rarity" : "Veznan_GR_rarity_3" }}
          ]
-      },
-      {
-         "id" : "Poison_dart_Loot",
-         "difficulty" : 1,
-         "dungeon" : "",
-         "entries" :
-         [
-            { "type" : "nothing", "chances" : 80, "data" : { }},
-            { "type" : "item", "chances" : 20, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
-         ]
-      },
-      {
-         "id" : "Poison_dart_Loot",
-         "difficulty" : 3,
-         "dungeon" : "",
-         "entries" :
-         [
-            { "type" : "nothing", "chances" : 75, "data" : { }},
-            { "type" : "item", "chances" : 25, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
-         ]
-      },
-      {
-         "id" : "Poison_dart_Loot",
-         "difficulty" : 5,
-         "dungeon" : "",
-         "entries" :
-         [
-            { "type" : "nothing", "chances" : 70, "data" : { }},
-            { "type" : "item", "chances" : 30, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
-         ]
-      },
-      {
-         "id" : "Poison_dart_Loot",
-         "difficulty" : 6,
-         "dungeon" : "",
-         "entries" :
-         [
-            { "type" : "nothing", "chances" : 65, "data" : { }},
-            { "type" : "item", "chances" : 35, "data" : { "type" : "estate", "id" : "poison_dart_2", "amount" : 1 }}
-         ]
       }
    ]
 }

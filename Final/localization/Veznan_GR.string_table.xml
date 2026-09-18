@@ -2,6 +2,7 @@
 <root>
 <language id="english">
 
+<entry id="buff_stat_tooltip_upgrade_discount_GRmarkedBlightammountTT"><![CDATA[+100%% {colour_start|blight}Blight{colour_end} Amount vs {colour_start|mark}Marked{colour_end}]]></entry>
 <entry id="buff_bsrc_never_again"><![CDATA[]]></entry>
 <entry id="tray_icon_tooltip_buff_duration_after_round_format"><![CDATA[%s (%d Rounds)]]></entry>
 <entry id="buff_rule_tooltip_has_item_id"><![CDATA[%s if %s in inventory]]></entry>

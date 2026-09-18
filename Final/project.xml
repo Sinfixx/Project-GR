@@ -2,11 +2,11 @@
 <project>
 	<PreviewIconFile>preview_icon.png</PreviewIconFile>
 	<ItemDescriptionShort/>
-	<ModDataPath>D:/Download/Steam/steamapps/common/DarkestDungeon/mods/Veznan_GR/</ModDataPath>
-	<Title>She&apos;s Grave Robber</Title>
+	<ModDataPath>C:/WorkshopDL/steamcmd/steamapps/workshop/content/262060/Final/</ModDataPath>
+	<Title>Grave Robber Test</Title>
 	<Language>english</Language>
 	<UpdateDetails/>
-	<Visibility>public</Visibility>
+	<Visibility>private</Visibility>
 	<UploadMode>direct_upload</UploadMode>
 	<VersionMajor>0</VersionMajor>
 	<VersionMinor>0</VersionMinor>
@@ -18,6 +18,6 @@
 		<Tags>Grave Robber</Tags>
 	</Tags>
 	<ItemDescription/>
-	<PublishedFileId>2985619709</PublishedFileId>
+	<PublishedFileId>3803462692</PublishedFileId>
 </project>
 

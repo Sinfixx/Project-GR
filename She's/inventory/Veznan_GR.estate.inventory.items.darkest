@@ -1,2 +1,0 @@
-inventory_item: .type "estate" .id "poison_dart_1" .base_stack_limit 1 .purchase_gold_value 0 .sell_gold_value 0 .estate_can_be_provision false
-inventory_item: .type "estate" .id "poison_dart_2" .base_stack_limit 6 .purchase_gold_value 0 .sell_gold_value 0 .estate_can_be_provision true .wait_for_item_use_to_finish true

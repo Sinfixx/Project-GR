@@ -14,35 +14,17 @@ armour: .name "grave_robber_armour_2" .def 20% .prot 0 .hp 28 .spd 0 .upgradeReq
 armour: .name "grave_robber_armour_3" .def 25% .prot 0 .hp 32 .spd 0 .upgradeRequirementCode 2
 armour: .name "grave_robber_armour_4" .def 30% .prot 0 .hp 36 .spd 0 .upgradeRequirementCode 3
 
-combat_skill: .id "pick" .level 0 .type "melee" .atk 90%  .dmg -15% .crit 1% .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Pick_Debuff_instant" "GR_Pick_Debuff" .generation_guaranteed true
-combat_skill: .id "pick" .level 1 .type "melee" .atk 95%  .dmg -15% .crit 2% .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Pick_Debuff_instant" "GR_Pick_Debuff"
-combat_skill: .id "pick" .level 2 .type "melee" .atk 100% .dmg -15% .crit 3% .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Pick_Debuff_instant" "GR_Pick_Debuff"
-combat_skill: .id "pick" .level 3 .type "melee" .atk 105% .dmg -15% .crit 4% .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Pick_Debuff_instant" "GR_Pick_Debuff"
-combat_skill: .id "pick" .level 4 .type "melee" .atk 110% .dmg -15% .crit 5% .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Pick_Debuff_instant" "GR_Pick_Debuff"
+combat_skill: .id "pick" .level 0 .type "melee" .atk 90%  .dmg 0% .crit 1% .move 1 0 .launch 321 .target 12 .is_crit_valid True .ignore_protection true .generation_guaranteed true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GRprotdebuff 1" "PickBleed 1" .valid_modes Veznan_GR
+combat_skill: .id "pick" .level 1 .type "melee" .atk 95%  .dmg 0% .crit 2% .move 1 0 .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GRprotdebuff 2" "PickBleed 2" .valid_modes Veznan_GR
+combat_skill: .id "pick" .level 2 .type "melee" .atk 100% .dmg 0% .crit 3% .move 1 0 .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GRprotdebuff 3" "PickBleed 3" .valid_modes Veznan_GR
+combat_skill: .id "pick" .level 3 .type "melee" .atk 105% .dmg 0% .crit 4% .move 1 0 .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GRprotdebuff 4" "PickBleed 4" .valid_modes Veznan_GR
+combat_skill: .id "pick" .level 4 .type "melee" .atk 110% .dmg 0% .crit 5% .move 1 0 .launch 321 .target 12 .is_crit_valid True .ignore_protection true .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GRprotdebuff 5" "PickBleed 5" .valid_modes Veznan_GR
 
-combat_skill: .id "pick" .level 0 .effect "GR_Pick_Target_Debuff" "GR_Pick_Buff_ON" "GR_Pick_Target_Buff" "GR_Pick_Buff"
-combat_skill: .id "pick" .level 1 .effect "GR_Pick_Target_Debuff" "GR_Pick_Buff_ON" "GR_Pick_Target_Buff" "GR_Pick_Buff"
-combat_skill: .id "pick" .level 2 .effect "GR_Pick_Target_Debuff" "GR_Pick_Buff_ON" "GR_Pick_Target_Buff" "GR_Pick_Buff"
-combat_skill: .id "pick" .level 3 .effect "GR_Pick_Target_Debuff" "GR_Pick_Buff_ON" "GR_Pick_Target_Buff" "GR_Pick_Buff"
-combat_skill: .id "pick" .level 4 .effect "GR_Pick_Target_Debuff" "GR_Pick_Buff_ON" "GR_Pick_Target_Buff" "GR_Pick_Buff"
-
-combat_skill: .id "pick" .level 0 .effect "GR_Pick_loot_get_A1" "Poison_dart_loot_A1" "GR_Pick_corpse_kill" "GR_Pick_TT1" .valid_modes Veznan_GR
-combat_skill: .id "pick" .level 1 .effect "GR_Pick_loot_get_B1" "Poison_dart_loot_A2" "GR_Pick_corpse_kill" "GR_Pick_TT2" .valid_modes Veznan_GR
-combat_skill: .id "pick" .level 2 .effect "GR_Pick_loot_get_C1" "Poison_dart_loot_A3" "GR_Pick_corpse_kill" "GR_Pick_TT3" .valid_modes Veznan_GR
-combat_skill: .id "pick" .level 3 .effect "GR_Pick_loot_get_D1" "Poison_dart_loot_A4" "GR_Pick_corpse_kill" "GR_Pick_TT4" .valid_modes Veznan_GR
-combat_skill: .id "pick" .level 4 .effect "GR_Pick_loot_get_E1" "Poison_dart_loot_A5" "GR_Pick_corpse_kill" "GR_Pick_TT5" .valid_modes Veznan_GR
-
-combat_skill: .id "lunge" .level 0 .type "melee" .atk 95%  .dmg 40% .crit 8%  .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Poison_Killer1" "GR_Poison_Killer_TT1"
-combat_skill: .id "lunge" .level 1 .type "melee" .atk 100% .dmg 40% .crit 9%  .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Poison_Killer2" "GR_Poison_Killer_TT2"
-combat_skill: .id "lunge" .level 2 .type "melee" .atk 105% .dmg 40% .crit 10% .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Poison_Killer3" "GR_Poison_Killer_TT3"
-combat_skill: .id "lunge" .level 3 .type "melee" .atk 110% .dmg 40% .crit 11% .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Poison_Killer4" "GR_Poison_Killer_TT4"
-combat_skill: .id "lunge" .level 4 .type "melee" .atk 115% .dmg 40% .crit 12% .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR_Poison_Killer5" "GR_Poison_Killer_TT5"
-
-combat_skill: .id "lunge" .level 0 .effect "Poison_dart_loot_A1" .valid_modes Veznan_GR
-combat_skill: .id "lunge" .level 1 .effect "Poison_dart_loot_A2" .valid_modes Veznan_GR
-combat_skill: .id "lunge" .level 2 .effect "Poison_dart_loot_A3" .valid_modes Veznan_GR
-combat_skill: .id "lunge" .level 3 .effect "Poison_dart_loot_A4" .valid_modes Veznan_GR
-combat_skill: .id "lunge" .level 4 .effect "Poison_dart_loot_A5" .valid_modes Veznan_GR
+combat_skill: .id "lunge" .level 0 .type "melee" .atk 95%  .dmg 40% .crit 8%  .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "lungestealthdmglow1" "lungestealthdmghigh1" "GRdestealth" "GRignoreprot" "LungeCrit 1" .valid_modes Veznan_GR
+combat_skill: .id "lunge" .level 1 .type "melee" .atk 100% .dmg 40% .crit 9%  .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "lungestealthdmglow2" "lungestealthdmghigh2" "GRdestealth" "GRignoreprot" "LungeCrit 2" .valid_modes Veznan_GR
+combat_skill: .id "lunge" .level 2 .type "melee" .atk 105% .dmg 40% .crit 10% .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "lungestealthdmglow3" "lungestealthdmghigh3" "GRdestealth" "GRignoreprot" "LungeCrit 3" .valid_modes Veznan_GR
+combat_skill: .id "lunge" .level 3 .type "melee" .atk 110% .dmg 40% .crit 11% .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "lungestealthdmglow4" "lungestealthdmghigh4" "GRdestealth" "GRignoreprot" "LungeCrit 4" .valid_modes Veznan_GR
+combat_skill: .id "lunge" .level 4 .type "melee" .atk 115% .dmg 40% .crit 12% .move 0 2 .launch 43 .target 123 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "lungestealthdmglow5" "lungestealthdmghigh5" "GRdestealth" "GRignoreprot" "LungeCrit 5" .valid_modes Veznan_GR
 
 combat_skill: .id "pirouette" .level 0 .type "ranged" .atk 95%  .dmg -20% .crit 8%  .move 3 0 .launch 21 .target ~12 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Pirouette_Debuff" "Pirouette_Daze"
 combat_skill: .id "pirouette" .level 1 .type "ranged" .atk 100% .dmg -20% .crit 9%  .move 3 0 .launch 21 .target ~12 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Pirouette_Debuff" "Pirouette_Daze"
@@ -82,17 +64,11 @@ combat_skill: .id "thrown_dagger" .level 2 .effect "Poison_dart_loot_C1" "GR_Thr
 combat_skill: .id "thrown_dagger" .level 3 .effect "Poison_dart_loot_D1" "GR_Thrown_Dagger_TTa4" "GR_Thrown_Dagger_TTb4" .valid_modes Veznan_GR
 combat_skill: .id "thrown_dagger" .level 4 .effect "Poison_dart_loot_E1" "GR_Thrown_Dagger_TTa5" "GR_Thrown_Dagger_TTb5" .valid_modes Veznan_GR
 
-combat_skill: .id "poison_dart" .level 0 .type "ranged" .atk 95%  .dmg -60% .crit 7.5%  .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Poison_dart_Blight1" "Poison_dart_Debuff1" .is_continue_turn true .per_turn_limit 1
-combat_skill: .id "poison_dart" .level 1 .type "ranged" .atk 100% .dmg -60% .crit 8.5%  .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Poison_dart_Blight2" "Poison_dart_Debuff2" .is_continue_turn true .per_turn_limit 1
-combat_skill: .id "poison_dart" .level 2 .type "ranged" .atk 105% .dmg -60% .crit 9.5%  .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Poison_dart_Blight3" "Poison_dart_Debuff3" .is_continue_turn true .per_turn_limit 1
-combat_skill: .id "poison_dart" .level 3 .type "ranged" .atk 110% .dmg -60% .crit 10.5% .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Poison_dart_Blight4" "Poison_dart_Debuff4" .is_continue_turn true .per_turn_limit 1
-combat_skill: .id "poison_dart" .level 4 .type "ranged" .atk 115% .dmg -60% .crit 11.5% .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "Poison_dart_Blight5" "Poison_dart_Debuff5" .is_continue_turn true .per_turn_limit 1
-
-combat_skill: .id "poison_dart" .level 0 .effect "Poison_dart_Item" "Poison_dart_Restart_ON" "Poison_dart_TT1" .valid_modes Veznan_GR
-combat_skill: .id "poison_dart" .level 1 .effect "Poison_dart_Item" "Poison_dart_Restart_ON" "Poison_dart_TT2" .valid_modes Veznan_GR
-combat_skill: .id "poison_dart" .level 2 .effect "Poison_dart_Item" "Poison_dart_Restart_ON" "Poison_dart_TT3" .valid_modes Veznan_GR
-combat_skill: .id "poison_dart" .level 3 .effect "Poison_dart_Item" "Poison_dart_Restart_ON" "Poison_dart_TT4" .valid_modes Veznan_GR
-combat_skill: .id "poison_dart" .level 4 .effect "Poison_dart_Item" "Poison_dart_Restart_ON" "Poison_dart_TT5" .valid_modes Veznan_GR
+combat_skill: .id "poison_dart" .level 0 .type "ranged" .atk 95%  .dmg -60% .crit 7.5%  .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR Blight Debuff 1S" "dartMarkBonusA1" "dartsMarkBonusB1" "GR Blight 1S" "GR marked Blight ammountTT" .valid_modes Veznan_GR
+combat_skill: .id "poison_dart" .level 1 .type "ranged" .atk 100% .dmg -60% .crit 8.5%  .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR Blight Debuff 1S" "dartMarkBonusA2" "dartsMarkBonusB1" "GR Blight 2S" "GR marked Blight ammountTT" .valid_modes Veznan_GR
+combat_skill: .id "poison_dart" .level 2 .type "ranged" .atk 105% .dmg -60% .crit 9.5%  .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR Blight Debuff 1S" "dartMarkBonusA3" "dartsMarkBonusB1" "GR Blight 3S" "GR marked Blight ammountTT" .valid_modes Veznan_GR
+combat_skill: .id "poison_dart" .level 3 .type "ranged" .atk 110% .dmg -60% .crit 10.5% .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR Blight Debuff 1S" "dartMarkBonusA4" "dartsMarkBonusB1" "GR Blight 4S" "GR marked Blight ammountTT" .valid_modes Veznan_GR
+combat_skill: .id "poison_dart" .level 4 .type "ranged" .atk 115% .dmg -60% .crit 11.5% .launch 432 .target 1234 .is_crit_valid True .effect "Veznan_GR_Quirk" "Veznan_GR_Actordot" "GR Blight Debuff 1S" "dartMarkBonusA5" "dartsMarkBonusB1" "GR Blight 5S" "GR marked Blight ammountTT" .valid_modes Veznan_GR
 
 combat_skill: .id "toxin_trickery" .level 0 .type "melee" .atk 0% .dmg 0% .crit 0% .per_battle_limit 2 .launch 4321 .target .is_crit_valid True .effect "Veznan_GR_Quirk" "Toxin_trickery_Cure" "Toxin_trickery_Debuff" "Toxin_trickery_Heal" .is_stall_invalidating false
 combat_skill: .id "toxin_trickery" .level 1 .type "melee" .atk 0% .dmg 0% .crit 0% .per_battle_limit 2 .launch 4321 .target .is_crit_valid True .effect "Veznan_GR_Quirk" "Toxin_trickery_Cure" "Toxin_trickery_Debuff" "Toxin_trickery_Heal" .is_stall_invalidating false

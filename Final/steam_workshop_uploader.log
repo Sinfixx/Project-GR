@@ -1,7 +1,10 @@
 
 -------------------------------------------------------------------------------
-Parsing project file - D:\Download\Steam\steamapps\common\DarkestDungeon\mods\Veznan_GR\project.xml
-Mod Data Directory = D:/Download/Steam/steamapps/common/DarkestDungeon/mods/Veznan_GR/
+Parsing project file - C:\WorkshopDL\steamcmd\steamapps\workshop\content\262060\Final\project.xml
+Mod Data Directory = C:/WorkshopDL/steamcmd/steamapps/workshop/content/262060/Final/
+
+Creating new item...
+.....Created
 
 -------------------------------------------------------------------------------
 Processing Map Files files...
@@ -14,7 +17,7 @@ Building Languages
 Exporting .loc2 files
 
 -------------------------------------------------------------------------------
-Searching for preview icon file D:/Download/Steam/steamapps/common/DarkestDungeon/mods/Veznan_GR/preview_icon.png...FOUND!
+Searching for preview icon file C:/WorkshopDL/steamcmd/steamapps/workshop/content/262060/Final/preview_icon.png...FOUND!
 <UploadMode> - Set to direct_upload
 
 
@@ -133,6 +136,7 @@ fx/poison_dart_2/poison_dart_2.sprite.atlas
 fx/poison_dart_2/poison_dart_2.sprite.png
 fx/poison_dart_2/poison_dart_2.sprite.skel
 heroes/grave_robber/grave_robber.ability.eight.png
+heroes/grave_robber/grave_robber.ability.one.png
 heroes/grave_robber/grave_robber.art.darkest
 heroes/grave_robber/grave_robber.info.darkest
 heroes/grave_robber/grave_robber.override.darkest
@@ -147,3 +151,59 @@ activity_log/quirk_transition_entry_backdrop_Veznan_GR_quirk_3.png
 activity_log/quirk_transition_entry_backdrop_Veznan_GR_quirk_4.png
 activity_log/quirk_transition_entry_backdrop_Veznan_GR_quirk_5.png
 activity_log/quirk_transition_entry_backdrop_Veznan_GR_quirk_6.png
+audio/Veznan_GR.app.guid_overrides.json
+audio/Veznan_GR.app.load_order.json
+audio/Veznan_GR.campaign.guid_overrides.json
+audio/Veznan_GR.campaign.load_order.json
+audio/Veznan_GR.dungeon.guid_overrides.json
+audio/Veznan_GR.dungeon.load_order.json
+audio/Veznan_GR.heroes.guid_overrides.json
+audio/Veznan_GR.heroes.load_order.json
+audio/Veznan_GR.narration.guid_overrides.json
+audio/Veznan_GR.narration.json
+audio/Veznan_GR.narration.load_order.json
+audio/Veznan_GR.raid.guid_overrides.json
+audio/Veznan_GR.raid.load_order.json
+audio/Veznan_GR.system.guid_overrides.json
+audio/Veznan_GR.system.load_order.json
+audio/Veznan_GR.town.guid_overrides.json
+audio/Veznan_GR.town.load_order.json
+colours/Veznan_GR.colours.darkest
+effects/Veznan_GR.effects.darkest
+inventory/Veznan_GR.estate.inventory.items.darkest
+inventory/Veznan_GR.gem.inventory.items.darkest
+inventory/Veznan_GR.quest_item.inventory.items.darkest
+loading_screen/loading_screen.Veznan_GR_trinket_quest.png
+localization/3803462692_brazilian.loc2
+localization/3803462692_czech.loc2
+localization/3803462692_english.loc2
+localization/3803462692_french.loc2
+localization/3803462692_german.loc2
+localization/3803462692_italian.loc2
+localization/3803462692_japanese.loc2
+localization/3803462692_koreana.loc2
+localization/3803462692_koreanb.loc2
+localization/3803462692_polish.loc2
+localization/3803462692_russian.loc2
+localization/3803462692_schinese.loc2
+localization/3803462692_spanish.loc2
+localization/Veznan_GR.string_table.xml
+localization/missing_files.txt
+loot/Veznan_GR.loot.json
+overlays/tray_quirk.Veznan_GR_quirk_0.png
+overlays/tray_quirk.Veznan_GR_quirk_1.png
+overlays/tray_quirk.Veznan_GR_quirk_2.png
+overlays/tray_quirk.Veznan_GR_quirk_3.png
+overlays/tray_quirk.Veznan_GR_quirk_4.png
+overlays/tray_quirk.Veznan_GR_quirk_5.png
+overlays/tray_quirk.Veznan_GR_quirk_6.png
+trinkets/Veznan_GR.entries.trinkets.json
+trinkets/Veznan_GR.rarities.trinkets.json
+trinkets/Veznan_GR.sets.trinkets.json
+modfiles.txt
+preview_icon.png
+project.xml
+
+Submitting............................................................................................................................................Submitted.
+Saving project file C:\WorkshopDL\steamcmd\steamapps\workshop\content\262060\Final\project.xml
+
