@@ -4,7 +4,7 @@ Parsing project file - C:\WorkshopDL\steamcmd\steamapps\workshop\content\262060\
 Mod Data Directory = C:/WorkshopDL/steamcmd/steamapps/workshop/content/262060/Final/
 
 Creating new item...
-.....Created
+......Created
 
 -------------------------------------------------------------------------------
 Processing Map Files files...
@@ -174,19 +174,19 @@ inventory/Veznan_GR.estate.inventory.items.darkest
 inventory/Veznan_GR.gem.inventory.items.darkest
 inventory/Veznan_GR.quest_item.inventory.items.darkest
 loading_screen/loading_screen.Veznan_GR_trinket_quest.png
-localization/3803462692_brazilian.loc2
-localization/3803462692_czech.loc2
-localization/3803462692_english.loc2
-localization/3803462692_french.loc2
-localization/3803462692_german.loc2
-localization/3803462692_italian.loc2
-localization/3803462692_japanese.loc2
-localization/3803462692_koreana.loc2
-localization/3803462692_koreanb.loc2
-localization/3803462692_polish.loc2
-localization/3803462692_russian.loc2
-localization/3803462692_schinese.loc2
-localization/3803462692_spanish.loc2
+localization/3804348605_brazilian.loc2
+localization/3804348605_czech.loc2
+localization/3804348605_english.loc2
+localization/3804348605_french.loc2
+localization/3804348605_german.loc2
+localization/3804348605_italian.loc2
+localization/3804348605_japanese.loc2
+localization/3804348605_koreana.loc2
+localization/3804348605_koreanb.loc2
+localization/3804348605_polish.loc2
+localization/3804348605_russian.loc2
+localization/3804348605_schinese.loc2
+localization/3804348605_spanish.loc2
 localization/Veznan_GR.string_table.xml
 localization/missing_files.txt
 loot/Veznan_GR.loot.json
@@ -204,6 +204,6 @@ modfiles.txt
 preview_icon.png
 project.xml
 
-Submitting............................................................................................................................................Submitted.
+Submitting..........................................................................................................................................................................................................................................................................Submitted.
 Saving project file C:\WorkshopDL\steamcmd\steamapps\workshop\content\262060\Final\project.xml
 
