@@ -91,6 +91,8 @@ tag: .id "light"
 tag: .id "non-religious"
 tag: .id "house_of_the_yellow_hand"
 
+display_modifier: .disabled_popup_text_types disease_resist
+
 deaths_door: .buffs deathsdoorACCDebuff deathsdoorDMGLowDebuff deathsdoorDMGHighDebuff deathsdoorSPDDebuff deathsdoorSRDebuff .recovery_buffs mortalityACCDebuff mortalityDMGLowDebuff mortalityDMGHighDebuff mortalitySPDDebuff mortalitySRDebuff .recovery_heart_attack_buffs heartattackACCDebuff heartattackDMGLowDebuff heartattackDMGHighDebuff heartattackSPDDebuff heartattackSRDebuff .enter_effects Veznan_GR_Death_Door1 Veznan_GR_Death_Door2 Veznan_GR_Death_Door3 Veznan_GR_Death_Door4 .enter_effect_round_cooldown 1
 controlled: .target_rank 3
 id_index: .index 6
